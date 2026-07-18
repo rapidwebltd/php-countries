@@ -1,5 +1,8 @@
 # PHP Countries
 
+> [!WARNING]
+> This package is retired and no longer maintained. Use [`jord-jd/php-countries`](https://packagist.org/packages/jord-jd/php-countries) instead; it is the maintained successor and no longer depends on the obsolete `mledoze/countries` Composer package.
+
 [![Build Status](https://travis-ci.org/rapidwebltd/php-countries.svg?branch=master)](https://travis-ci.org/rapidwebltd/php-countries)
 [![Coverage Status](https://coveralls.io/repos/github/rapidwebltd/php-countries/badge.svg?branch=master)](https://coveralls.io/github/rapidwebltd/php-countries?branch=master)
 
